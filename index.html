@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teranga Stays</title>
-<meta name="description" content="Teranga Stays, a rental marketplace. Coming soon.">
+<title>Teranga Stays – Short-term rentals in Abidjan, Côte d'Ivoire</title>
+<meta name="description" content="Teranga Stays is a short-term rental marketplace for Abidjan, Côte d'Ivoire, operated by KOKO MANDJARO LLC. Verified apartments and houses, booked directly with local hosts.">
 <style>
   :root { --ink:#14213D; --mute:#5B6478; --bg:#F6F4EF; --card:#FFFFFF; --sun:#E8A33D; --line:#E4E0D6; --ok:#1C7A5A; }
   * { box-sizing:border-box; }
@@ -16,16 +16,21 @@
   .logo span { color:var(--sun); }
   .lang button { border:1px solid var(--line); background:var(--card); border-radius:999px; padding:6px 12px; font:inherit; cursor:pointer; }
   .lang button[aria-pressed=true] { background:var(--ink); color:#fff; border-color:var(--ink); }
-  .hero { padding:64px 0 48px; }
-  .hero h1 { font-size:clamp(2rem, 5vw, 3.2rem); line-height:1.1; margin:0 0 16px; letter-spacing:-.02em; max-width:16ch; }
-  .hero p { font-size:1.15rem; color:var(--mute); max-width:56ch; margin:0; }
+  .hero { padding:56px 0 40px; }
+  .hero h1 { font-size:clamp(2rem, 5vw, 3.2rem); line-height:1.1; margin:0 0 16px; letter-spacing:-.02em; max-width:18ch; }
+  .hero p { font-size:1.15rem; color:var(--mute); max-width:60ch; margin:0; }
   .badge { display:inline-flex; gap:6px; align-items:center; color:var(--sun); font-weight:700; margin-bottom:14px; text-transform:uppercase; letter-spacing:.06em; font-size:.85rem; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; margin:8px 0 40px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; margin:8px 0 0; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
   .card h3 { margin:0 0 6px; font-size:1.05rem; }
   .card p { margin:0; color:var(--mute); }
+  .card ul { margin:0; padding-left:18px; color:var(--mute); }
+  .card li { margin:4px 0; }
   h2 { font-size:1.5rem; margin:0 0 12px; }
-  section { margin:0 0 40px; }
+  section { margin:0 0 44px; }
+  .about { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; }
+  .about p { margin:0 0 10px; color:var(--mute); }
+  .about p:last-child { margin:0; }
   .contact { background:var(--ink); color:#fff; border-radius:16px; padding:28px; }
   .contact h2 { color:#fff; }
   .contact dl { display:grid; grid-template-columns:max-content 1fr; gap:8px 20px; margin:0; }
@@ -49,12 +54,20 @@
   </header>
 
   <div class="hero">
-    <div class="badge"><span data-lang="en">Coming soon</span><span data-lang="fr">Bientôt disponible</span></div>
-    <h1 data-lang="en">A rental marketplace</h1>
-    <h1 data-lang="fr">Une plateforme de location</h1>
-    <p data-lang="en">Teranga Stays connects guests with hosts. We're preparing our launch.</p>
-    <p data-lang="fr">Teranga Stays met en relation voyageurs et hôtes. Nous préparons notre lancement.</p>
+    <div class="badge"><span data-lang="en">Launching soon in Abidjan</span><span data-lang="fr">Bientôt à Abidjan</span></div>
+    <h1 data-lang="en">Short-term rentals in Abidjan, Côte d'Ivoire</h1>
+    <h1 data-lang="fr">Locations de courte durée à Abidjan, Côte d'Ivoire</h1>
+    <p data-lang="en">Teranga Stays is an online marketplace where travellers find and book furnished apartments and houses for a few nights or a few weeks, directly with local hosts. Every listing is visited and checked by our team before it gets a verified badge.</p>
+    <p data-lang="fr">Teranga Stays est une plateforme en ligne où les voyageurs trouvent et réservent des appartements et maisons meublés pour quelques nuits ou quelques semaines, directement auprès d'hôtes locaux. Chaque logement est visité et vérifié par notre équipe avant de recevoir le badge « vérifié ».</p>
   </div>
+
+  <section class="about" id="about">
+    <h2 data-lang="en">About us</h2><h2 data-lang="fr">À propos</h2>
+    <p data-lang="en"><strong>Teranga Stays is a service of KOKO MANDJARO LLC</strong>, a company registered in New Jersey, USA. "Teranga" means hospitality in Wolof, and that is what we want every stay to feel like.</p>
+    <p data-lang="fr"><strong>Teranga Stays est un service de KOKO MANDJARO LLC</strong>, société enregistrée dans le New Jersey, aux États-Unis. « Teranga » signifie hospitalité en wolof, et c'est ce que nous voulons offrir à chaque séjour.</p>
+    <p data-lang="en">We are preparing our launch in Abidjan. Hosts who would like to list a property, and partners who would like to work with us, can contact us below.</p>
+    <p data-lang="fr">Nous préparons notre lancement à Abidjan. Les hôtes qui souhaitent publier un logement, et les partenaires qui souhaitent travailler avec nous, peuvent nous contacter ci-dessous.</p>
+  </section>
 
   <section class="contact" id="contact">
     <h2 data-lang="en">Contact us</h2><h2 data-lang="fr">Nous contacter</h2>
@@ -71,7 +84,7 @@
   </section>
 
   <footer>
-    © <span id="year">2026</span> KOKO MANDJARO LLC. Teranga Stays.
+    © <span id="year">2026</span> KOKO MANDJARO LLC. Teranga Stays is a service of KOKO MANDJARO LLC.
     <span data-lang="en">All rights reserved.</span><span data-lang="fr">Tous droits réservés.</span>
   </footer>
 </div>
